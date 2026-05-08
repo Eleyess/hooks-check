@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #141414;
+  color: white;
+}
+
+.App {
+  text-align: center;
+  padding: 30px;
+}
+
+.movieList {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.movieCard {
+  background: #1f1f1f;
+  width: 250px;
+  padding: 15px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.movieCard:hover {
+  transform: scale(1.03);
+}
+
+.movieCard img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.filter,
+.addMovie {
+  margin-bottom: 25px;
+}
+
+input {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: crimson;
+  color: white;
+  cursor: pointer;
+}
