@@ -1,34 +1,29 @@
 /**
  * MovieCard.jsx - Composant Carte de Film
- * 
- * Affiche une seule carte de film avec:
- * - L'affiche du film (image)
- * - Le titre
- * - La description
- * - La note de 1 à 10
- * 
- * Props:
- * - movie: objet contenant {title, description, posterURL, rating}
  */
 
 import React from "react";
+import { Link } from "react-router-dom"; // 👈 Import indispensable pour naviguer
 
 function MovieCard({ movie }) {
   return (
-    <div className="movieCard">
+    // 👈 On enveloppe la div avec un composant Link pointant vers l'ID du film
+    <Link to={`/movie/${movie.id}`} style={{ textDecoration: 'none', color: 'inherit' }}>
+      <div className="movieCard" style={{ cursor: "pointer" }}>
 
-      <img
-        src={movie.posterURL}
-        alt={movie.title}
-      />
+        <img
+          src={movie.posterURL}
+          alt={movie.title}
+        />
 
-      <h2>{movie.title}</h2>
+        <h2>{movie.title}</h2>
 
-      <p>{movie.description}</p>
+        <p>{movie.description}</p>
 
-      <h3>⭐ {movie.rating}</h3>
+        <h3>⭐ {movie.rating}</h3>
 
-    </div>
+      </div>
+    </Link>
   );
 }
 
